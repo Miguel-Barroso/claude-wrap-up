@@ -113,7 +113,7 @@ inventing a format.
 | --- | --- |
 | `memory` | notes the index doesn't point at, index links that point at nothing, frontmatter gaps, duplicate note names, and an index grown past the size that actually loads at session start (200 lines / 25 KB) |
 | `due` | a date in a note, next to a word like EXPIRES / deadline / re-check, that is overdue or close |
-| `processes` | watcher-like processes — pollers, `tail -f`, `nohup` loops — each labelled `this-session`, `other-session`, `orphan` or `outside-claude` by walking its ancestry |
+| `processes` | watcher-like processes — pollers, `tail -f`, `nohup` loops — each labeled `this-session`, `other-session`, `orphan` or `outside-claude` by walking its ancestry |
 | `temp` | scratch paths, split into ones newer than the current session's start and ones older, with sizes |
 | `schedules` | crontab entries, launchd agents, systemd user timers and Claude scheduled tasks, flagging the ones created during this session |
 | `git` | per repo: uncommitted and untracked files, unpushed commits, branches whose upstream is gone, stashes, worktrees |
@@ -121,7 +121,7 @@ inventing a format.
 `--only memory,due` runs a subset. `--json` gives everything, uncapped. Exit 1 means something needs
 attention; it is not a failure.
 
-### Why ownership labelling matters
+### Why ownership labeling matters
 
 Two Claude sessions on one machine will happily stop each other's work. The checker walks each
 process's ancestry to find which `claude` process owns it, so `this-session` means this one and

@@ -11,7 +11,7 @@ A read-only checker does the mechanical part.
 
 Next to this file:
 - `wrapup-check`: the checker. It reports memory-index problems, dated items coming due, watcher
-  processes (each labelled by owner), temp paths, leftover schedules and git state. Flags: `--json`,
+  processes (each labeled by owner), temp paths, leftover schedules and git state. Flags: `--json`,
   `--brief`, `--only memory,due,processes,temp,schedules,git`, `--remote [HOST…]`, `--show-config`,
   `--today YYYY-MM-DD`, `--no-sizes`. Exit 1 means something needs attention; it is not a failure.
 - `config.example.json`: every setting, with what it is for. Copy it only to change a default.
@@ -148,7 +148,7 @@ leave it ready and ask in the report, in one line: what, and which branch.
 - **Temp:** delete the session's temp files and directories by exact path, locally and remotely (host
   `/tmp`, container `/tmp`; container names can change on redeploy, so find containers with a
   filter). Don't delete by prefix glob, because a concurrent session may use the same prefix. List
-  again afterwards to confirm.
+  again afterward to confirm.
 - **Rollback copies:** keep them by default and list each with its path, date and what it protects.
   Delete one only when it is provably redundant, for example a verified backup already holds the same
   data. Name the backup and how you verified it, and say so in the report.
